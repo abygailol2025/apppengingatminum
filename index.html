@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akuamate - Pengingat Minum Air</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Akuamate</h1>
+            <p>Pengingat minum air cerdas untuk hidup lebih sehat.</p>
+        </header>
+
+        <main>
+            <section class="card settings-card">
+                <h3>Atur Target Harian Anda</h3>
+                <div class="form-group">
+                    <label for="weight">Berat Badan (kg)</label>
+                    <input type="number" id="weight" value="60" min="10">
+                </div>
+                <div class="form-group">
+                    <label for="activity">Tingkat Aktivitas</label>
+                    <select id="activity">
+                        <option value="sedentary">Jarang Olahraga</option>
+                        <option value="light">Olahraga Ringan (1-3x/minggu)</option>
+                        <option value="moderate">Olahraga Sedang (3-5x/minggu)</option>
+                        <option value="active">Sangat Aktif (6-7x/minggu)</option>
+                    </select>
+                </div>
+                <button id="setTargetBtn" class="btn-primary">Atur Target</button>
+                <h2 id="targetDisplay">Target Harian: 2500 ml</h2>
+            </section>
+
+            <section class="card tracker-card">
+                <h3>Asupan Hari Ini</h3>
+                <div id="hydrationVisual" class="hydration-visual">
+                    <div id="waterLevel" class="water-level"></div>
+                </div>
+                <div class="tracker-info">
+                    <span id="currentIntakeDisplay">0 ml</span> / <span id="targetAmountDisplay">2500 ml</span>
+                </div>
+                <h3 id="percentageDisplay">0% Tercapai</h3>
+                <p id="congratsMessage" class="congrats-message">Hebat! Target harianmu sudah tercapai!</p>
+
+                <h4>Tambah Asupan</h4>
+                <div class="container-buttons">
+                    <button class="btn-container" data-amount="150">Gelas (150 ml)</button>
+                    <button class="btn-container" data-amount="250">Cangkir (250 ml)</button>
+                    <button class="btn-container" data-amount="500">Botol (500 ml)</button>
+                </div>
+                <div class="custom-add">
+                    <input type="number" id="customAmount" placeholder="ml" min="1">
+                    <button id="addWaterBtn">Tambah</button>
+                </div>
+                <button id="resetBtn" class="btn-secondary">Reset Hari Ini</button>
+            </section>
+
+            <section class="card extra-settings">
+                <div class="night-mode-toggle">
+                    <label for="nightMode">Mode Malam</label>
+                    <input type="checkbox" id="nightMode" class="toggle-switch">
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        Copyright 2025, Made By AK
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
